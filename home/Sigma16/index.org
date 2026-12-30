@@ -1,13 +1,20 @@
 #+TITLE: Sigma16 home page
 #+AUTHOR: John T. O'Donnell
-#+DATE: August 2025
+#+DATE: December 2026
 #+EMAIL: john.t.odonnell9@gmail.com
+
+# Note: the html should be generated in a fresh emacs that has
+# *not* had M-x Sigma16 executed.
 
 #+HTML_HEAD: <link rel="stylesheet" href="../../docstyle.css"/>
 #+HTML_HEAD: <link rel="icon" type="image/png" href="../../graphics/favicon.ico"/>
 
 #+OPTIONS: toc:nil
 #+OPTIONS: num:nil
+
+#+BEGIN_CENTER
+[[https://jtod.github.io/index.html][John T. O'Donnell]]
+#+END_CENTER
 
 Sigma16 is a computer architecture designed for research and
 teaching in computer systems.  This application provides a
@@ -21,7 +28,7 @@ Opera, DuckDuckGo) but not on Safari or Firefox.
 
 #+BEGIN_EXPORT html
 <div class="quickstartbox">
-<a href="https://sigma16.herokuapp.com/Sigma16/build/release/Sigma16/Sigma16.html">
+<a href="https://sigma16.onrender.com/Sigma16/release/Sigma16.html">
   Click to run Sigma16 </a>
 </div>
 #+END_EXPORT
@@ -34,11 +41,13 @@ destination of that link may change from time to time.
 When the app runs in your browser, it will display the User
 Guide, which contains introductory tutorials as well as a
 detailed specification of the architecture, assembly
-language, and programming techniques.  You can also access
-the User Guide directly, without launching the app:
+language, and programming techniques.
 
-- [[https://sigma16.herokuapp.com/Sigma16/build/release/Sigma16/docs/UserGuide/Sigma16UserGuide.html][User Guide (html)]]
-- [[https://sigma16.herokuapp.com/Sigma16/build/release/Sigma16/docs/UserGuide/Sigma16UserGuide.pdf][User Guide (pdf)]]
+# You can also access
+# the User Guide directly, without launching the app:
+
+# - [[https://sigma16.herokuapp.com/Sigma16/build/release/Sigma16/docs/UserGuide/Sigma16UserGuide.html][User Guide (html)]]
+#  - [[https://sigma16.herokuapp.com/Sigma16/build/release/Sigma16/docs/UserGuide/Sigma16UserGuide.pdf][User Guide (pdf)]]
 
 This architecture is simpler than most commercial products,
 making it a good vehicle for teaching and experimentation:
@@ -69,7 +78,19 @@ making it a good vehicle for teaching and experimentation:
   the graphical user interface provided by the web app.  The
   command line tools require downloading and installation;
   see the User Guide for details.
-  
+
+*** Previous version
+
+An older version using a different Internet server; this is
+deprecated but can be used if the main server is down.
+
+#+BEGIN_EXPORT html
+<div class="quickstartbox">
+<a href="https://sigma16.herokuapp.com/Sigma16/build/release/Sigma16/Sigma16.html">
+  Click to run Sigma16 </a>
+</div>
+#+END_EXPORT
+
 *** About Sigma16
 
 - This sofware is free and open source.  The app is available

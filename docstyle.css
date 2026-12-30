@@ -9,14 +9,17 @@ body {
     line-height: 140%;
     }
 
+.centered {
+}
+
 h1 {
     color: #0000ff;
     border: solid; border-width: thin; border-color: red;
      padding-top: 0.5em;
      text-align: center;
      font-family: verdana;
-     font-size: 160%;
-     line-height:150%;
+     font-size: 150%;
+     line-height:160%;
      padding-bottom: 0.5em;
 }
 
